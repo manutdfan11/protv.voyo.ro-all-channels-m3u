@@ -18,11 +18,11 @@ http://91.235.165.117:8002/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="KanalD2.ro@SD",Kanal D2
 http://91.235.165.117:8002/play/a08a/index.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@SD",TVR 1
-https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist_b5160000.m3u8
+https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVR2.ro@SD",TVR 2
-https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b5160000.m3u8
+https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVR3.ro@SD",TVR 3
-https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist_b5160000.m3u8
+https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="NationalTV.ro@SD",National TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="NationalTV2.ro@SD",National TV 2
@@ -36,15 +36,15 @@ http://91.235.165.117:8002/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="EtnoTV.ro@SD",Etno TV
 https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="TVRCluj.ro@SD",TVR Cluj
-https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/chunklist_b5160000.m3u8
+https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVRCraiova.ro@SD",TVR Craiova
-https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/chunklist_b5160000.m3u8
+https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVRIasi.ro@SD",TVR Iasi
-https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/chunklist_b5160000.m3u8
+https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVRTârguMures.ro@SD",TVR Târgu Mures
-https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/chunklist_b5160000.m3u8
+https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVRTimisoara.ro@SD",TVR Timisoara
-https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/chunklist_b5160000.m3u8
+https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="VPTV.ro@SD",VPTV
 https://ios.cdn.dejacast.com/live//vptv/tracks-v1a1/mono.ts.m3u8?from=1793008116&to=1793036916&session=ivOI7aqPTQY5ODCk&source=cms&token=3-GxUD1wUWIokrTGUZq6L9Mq19Y=
 #EXTINF:-1 tvg-id="QuantumTV.ro@SD",Quantum TV
@@ -68,7 +68,7 @@ http://91.235.165.117:8002/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRomania.ro@SD",Euronews Romania
 https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
 #EXTINF:-1 tvg-id="TVRInfo.ro@SD",TVR Info
-https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/chunklist_b5160000.m3u8
+https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="RealitateaPlus.ro@SD",Realitatea Plus
 http://hls01ns.antenaplay.ro/hls/realitatea-plus-sd/index.m3u8
 #EXTINF:-1 tvg-id="PROCINEMA.ro@SD",PRO CINEMA
@@ -101,7 +101,8 @@ https://atomic.streamnet.ro/atomictv.m3u8
 http://91.235.165.117:8001/play/a01u/index.m3u8
 #EXTINF:-1 tvg-id="UTV.ro@SD",UTV
 https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/714.m3u8
-#EXTINF:-1 tvg-id="H!TMusicChannel.ro@SD",H!T Music http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 tvg-id="H!TMusicChannel.ro@SD",H!T Music 
+http://91.235.165.117:8001/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="PartyMix.ro@SD",Party Mix
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 #EXTINF:-1 tvg-id="EmiTV.ro@SD",Emi TV
@@ -119,9 +120,9 @@ https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 #EXTINF:-1 tvg-id="OrizontTV.ro@SD",Orizont TV
 https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="TVRFolclor.ro@SD",TVR Folclor
-https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/chunklist_b5160000.m3u8
+https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVRCultural.ro@SD",TVR Cultural
-https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/chunklist_b5160000.m3u8
+https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TV5Monde.ro@SD",TV5 Monde Europe
 https://hls01ns.antenaplay.ro/hls/tv5-monde-europe-sd/index.m3u8
 #EXTINF:-1 tvg-id="TrimitasTV.ro@SD",Trimitas TV
