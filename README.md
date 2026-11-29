@@ -7,16 +7,8 @@ SPORTS PROGRAM:
 
 
 
-![all link](https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-6/927533183_1572976464864407_8382430479557031801_n.jpg?stp=dst-webp_p843x403_q70&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d6485c&_nc_ohc=XyP_FQm0e_8Q7kNvwHDwXdI&_nc_oc=Ado1rZHDJC3ZCP8XpobgfpDGrP0VqUYkdT3O3d-wuP22fSLJbmBaFsDqqz5YTZH35io&_nc_zt=23&_nc_ht=scontent.fotp3-2.fna&_nc_gid=Wc0zDdLGPYOksJvPt2EOOg&_nc_ss=7b389&oh=00_AQXjsYCIHw7Cq1oCsQx841cKBMlOjEkWMAmdZJFeigbXmg&oe=6B106F01)
+![all link](https://scontent.fias1-2.fna.fbcdn.net/v/t39.30808-6/916955535_1572976281531092_136239017848525423_n.jpg?stp=dst-webp_p843x403_q70&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d6485c&_nc_ohc=yWrxsUruExsQ7kNvwE2t_Lc&_nc_oc=Adqo8qgr95TwlQHb1fYam6uLfOI4rClE9nJPeWyOj-AsAqHQji54YjRjYHInEGCWSic&_nc_zt=23&_nc_ht=scontent.fias1-2.fna&_nc_gid=LJIR0lrRbSbfCAwwmzmHHw&_nc_ss=7b389&oh=00_AQU_PzxCQcMxn4Trxz1xDEXLhgFU88aA6RwfCft2SXJPHg&oe=6B11D6B5)
 
-
-
-
-
-![alt link](https://cloudia.cms-ro.jyxo-tls.net/r680x380n/ac141507-19de-5d6b-b2ed-bc4e50f50069.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad)
-
-
-GLORY Kickboxing | GLORY Rivals LIVE on Pro Arena
 
 
 
