@@ -8,7 +8,7 @@ http://89.45.22.101:8011/play/a002/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@SD",Phoenix Riders - LIVE
 https://ios.cdn.dejacast.com/live/hyam/tracks-v1a1/mono.ts.m3u8?from=1795947302&to=1795976102&session=dO13KdpnElTLFWNd&source=cms&token=DlVfEOvLOEOhRGENvI6HVLYcvx8=
 #EXTINF:-1 tvg-id="TVRSport.ro@SD",TVR Sport
-https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/chunklist_b5160000.m3u8
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="ProTV.ro@SD",Pro TV
 http://91.235.165.117:8001/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="AcasăTV.ro@SD",Acasă TV
