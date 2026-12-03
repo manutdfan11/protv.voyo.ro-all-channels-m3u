@@ -26,7 +26,7 @@ https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="NationalTV.ro@SD",National TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="NationalTV2.ro@SD",National TV 2
-http://91.235.165.117:8002/play/a098/index.m3u8
+http://92.83.151.161:8808/play/a04v/index.m3u8
 #EXTINF:-1 tvg-id="National24Plus.ro@SD",National 24 Plus
 https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
 #EXTINF:-1 tvg-id="FavoritTV.ro@SD",Favorit TV
@@ -48,13 +48,13 @@ https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/chunklist
 #EXTINF:-1 tvg-id="VPTV.ro@SD",VPTV
 https://ios.cdn.dejacast.com/live//vptv/tracks-v1a1/mono.ts.m3u8?from=1793008116&to=1793036916&session=ivOI7aqPTQY5ODCk&source=cms&token=3-GxUD1wUWIokrTGUZq6L9Mq19Y=
 #EXTINF:-1 tvg-id="QuantumTV.ro@SD",Quantum TV
-https://vs2133.vcdn.biz/e18563dda28328c31bb4da770903a81b_megogo/live/hls/b/4000/u_sid/0/o/190218421/rsid/5a38d259-5c91-4be4-a334-500e3744f7fd/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.170*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid9182836729848549823-b4000000.m3u8
+http://91.235.165.117:8001/play/a06y/index.m3u8
 #EXTINF:-1 tvg-id="PROTVInternational.ro@SD",PRO TV International
 http://31.43.191.142:8080/live/191703089055131/01703089055686/8806.m3u8
 #EXTINF:-1 tvg-id="TravelMix.ro@SD",Travel Mix
-https://vs2122.vcdn.biz/ecc83596e191727bc74f13bb899fcca8_megogo/live/hls/b/4000/u_sid/0/o/183804761/rsid/1ed77b82-b207-4936-be52-f4ad882c6eaf/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.170*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid1443590578585785075-b4000000.m3u8
+http://91.235.165.117:8001/play/a08d/index.m3u8
 #EXTINF:-1 tvg-id="MetropolaTV.ro@SD",Metropola TV
-https://vs2141.vcdn.biz/2373ec2add6e6193ffed6a7fcda832c7_megogo/live/hls/b/4000/u_sid/0/o/183160901/rsid/57970a92-9892-4d5b-8b6f-e2d6fc4b7e6e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.170*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid5527240293315652411-b4000000.m3u8
+https://hls01ns.antenaplay.ro/hls/metropola-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="Beauty.ON.ro@SD",Beauty.ON
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 tvg-id="Digi24.ro@SD",Digi 24
@@ -92,7 +92,7 @@ https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="KissTV.ro@SD",Kiss TV
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-id="RockTV.ro@SD",Rock TV
-https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/7332.m3u8
+http://91.235.165.117:8001/play/a07p/index.m3u8
 #EXTINF:-1 tvg-id="MagicTV.ro@SD",Magic TV
 https://hls02ns.antenaplay.ro/hls/magic-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="AtomicTV.ro@SD",Atomic TV
@@ -112,7 +112,7 @@ https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="DiscoMix.ro@SD",Disco Mix
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 #EXTINF:-1 tvg-id="RapsodiaTV.ro@SD",Rapsodia TV
-https://vs2139.vcdn.biz/c8f2f74a3f2fdbddc39dd566fe16e963_megogo/live/hls/b/700_2490/u_sid/0/o/183161911/rsid/a0e4b495-8346-4941-bd02-ea61ee848784/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_120545f86871779ba8c4d9505b6dfca9e62bd46fa6b48b0d4829dd71a1adad01/type.live/chunklist-sid3280795862407301834-b700000.m3u8
+http://91.235.165.117:8001/play/a050/index.m3u8
 #EXTINF:-1 tvg-id="TraditionalTV.ro@SD",Traditional TV
 https://hls01ns.antenaplay.ro/hls/traditional-tv-hd/index.m3u8
 #EXTINF:-1 tvg-id="TVAS.ro@SD",TV AS
