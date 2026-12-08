@@ -16,3 +16,11 @@ SPORTS PROGRAM:
 
 
 Romania matches at the EHF EURO 2026 are LIVE on Pro Arena and VOYO Sport 1
+
+
+
+
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/68420589-3b76-4760-9158-a0b5d06ba2d9.jpg)
+
+
+EHF EURO 2026| GROUP B MATCHDAY 3 Program
