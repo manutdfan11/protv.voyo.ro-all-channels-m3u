@@ -24,7 +24,7 @@ https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="NationalTV.ro@SD",National TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="NationalTV2.ro@SD",National TV 2
-http://92.83.151.161:8808/play/a04v/index.m3u8
+https://vs2126.vcdn.biz/f36e1cab7be45fa951f56077f619bf87_megogo/live/hls/b/700_2490_4000/u_sid/0/o/244463491/rsid/d1762a17-2d64-4d6c-bacc-0940df07d7ba/u_uid/0/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/86.121.67.218*asn/u_srvc/109126/u_did/web_807e53b9430eb2fcc8bbb7d3166e66bda5968cea8c2143708eed9812295a370e/type.live/chunklist-sid8902105387964259384-b4000000.m3u8
 #EXTINF:-1 tvg-id="National24Plus.ro@SD",National 24 Plus
 https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
 #EXTINF:-1 tvg-id="FavoritTV.ro@SD",Favorit TV
